@@ -56,10 +56,9 @@ Apprendre à structurer un projet, se répartir les tâches, organiser le dével
 
 ### A) Les besoins fonctionnels
 
-
-| Fonctions Principales                                                                                                                 | Fonctions Contraintes                                                                      | Fonction d’Estime                     |
-| ------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------ | -------------------------------------- |
-| FP1: Avoir deux plateaux <br> FP2: Positionner ses bateaux <br> FP3: Tirer sur les bateaux adverse <br> FP4: Gagner <br>  | FC1: Visionner les tires adverse et les siens <br> FC2: Visionner les plateaux <br>  | (FE1: Avoir une interface graphique) |
+| Fonctions Principales                                                                                                                   | Fonctions Contraintes                                                                      | Fonction d’Estime                   |
+| --------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------ | ------------------------------------ |
+| FP1: Avoir deux plateaux`<br>` FP2: Positionner ses bateaux `<br>` FP3: Tirer sur les bateaux adverse `<br>` FP4: Gagner `<br>` | FC1: Visionner les tires adverse et les siens`<br>` FC2: Visionner les plateaux `<br>` | (FE1: Avoir une interface graphique) |
 
 ### B) Les besoins non fonctionnels
 
@@ -107,7 +106,7 @@ Elie prend en charge les fonctions en jaune.
 
 Enzo prend en charge les fonctions en rouge.
 
-### Variables globales
+### 1. Variables globales
 
 | Nom                 | Type                                   | Rôle                                                                                                                                        |
 | ------------------- | -------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -120,7 +119,7 @@ Enzo prend en charge les fonctions en rouge.
 | bateaux_dict_ordi   | dict{int: dict{tuple(int, int): bool}} | Dictionnaire mettant en relation la taille du bateau avec un dictionnaire qui met en relation chaque coordonnées du bateau avec leur état. |
 | is_tour_joueur      | bool                                   | True si le joueur doit jouer pendant le cycle. Random à l’initialisation.                                                                  |
 
-### Fonctions
+### 2. Fonctions
 
 | Nom           | Argument                                                                                            | Type | Rôle                                                                                                                           |
 | ------------- | --------------------------------------------------------------------------------------------------- | ---- | ------------------------------------------------------------------------------------------------------------------------------- |
