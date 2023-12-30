@@ -56,19 +56,17 @@ Apprendre à structurer un projet, se répartir les tâches, organiser le dével
 
 ### A) Les besoins fonctionnels
 
-| Fonctions Principales | FP1: Avoir deux plateaux
-FP2: Positionner ses bateaux
-FP3: Tirer sur les bateaux adverse
-FP4: Gagner |
-| --- | --- |
-| Fonctions Contraintes | FC1: Visionner les tires adverse et les siens
-FC2: Visionner les plateaux |
-| Fonction d’Estime | (FE1: Avoir une interface graphique) |
+
+
+| Fonctions Principales | FP1: Avoir deux plateaux <br> FP2: Positionner ses bateaux <br> FP3: Tirer sur les bateaux adverse <br> FP4: Gagner |
+| :---------------------: | ------------------------------------------------------------------------------------------------------------------------------------- |
+| Fonctions Contraintes | FC1: Visionner les tires adverse et les siens <br> FC2: Visionner les plateaux                                            |
+| Fonction d’Estime    | (FE1: Avoir une interface graphique)                                                                                               |
 
 ### B) Les besoins non fonctionnels
 
-| Caractéristiques | Valeur Minimales |  |  |  |
-| --- | --- | --- | --- | --- |
+| Caractéristiques     | Valeur Minimales               |                 |                          |               |
+| --------------------- | ------------------------------ | --------------- | ------------------------ | ------------- |
 | Appareil avec Windows | Espace de stockage nécessaire | RAM nécessaire | Python 3.11 + librairies | Windows 10/11 |
 
 ## 5. Les contraintes générales
@@ -77,14 +75,14 @@ FC2: Visionner les plateaux |
 
 L’application sera évalué selon les critère et les taux d’acceptabilité suivant, définit par la norme [ISO 25010](https://fr.wikipedia.org/wiki/Qualit%C3%A9_logicielle) relatif à la qualité des logiciels :
 
-| Critères de qualité | Taux d’acceptabilité |
-| --- | --- |
-| Capacité fonctionnelle | 100 |
-| Facilité d'utilisation | 95 |
-| Fiabilité | 100 |
-| Performance | / |
-| Maintenabilité | 95 |
-| Portabilité | / |
+| Critères de qualité   | Taux d’acceptabilité |
+| ----------------------- | ---------------------- |
+| Capacité fonctionnelle | 100                    |
+| Facilité d'utilisation | 95                     |
+| Fiabilité              | 100                    |
+| Performance             | /                      |
+| Maintenabilité         | 95                     |
+| Portabilité            | /                      |
 
 ### B) Temps de développement
 
@@ -113,29 +111,29 @@ Enzo prend en charge les fonctions en rouge.
 
 ### Variables globales
 
-| Nom | Type | Rôle |
-| --- | --- | --- |
-| running | bool | Statu du jeu |
-| plt_player | list[list[bool]] | Plateau contenant les bateaux du joueur |
-| plt_ordi | list[list[bool]] | Plateau contenant les bateaux de l’ordi |
-| plt_joueur_view | list[list[bool]] | Plateau contenant les tirs du joueurs et leurs résultats |
-| taille_nom_dict | dict{int:str} | Dictionnaire qui met en relation la taille du bateau avec son nom |
+| Nom                 | Type                                   | Rôle                                                                                                                                        |
+| ------------------- | -------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
+| running             | bool                                   | Statu du jeu                                                                                                                                 |
+| plt_player          | list[list[bool]]                       | Plateau contenant les bateaux du joueur                                                                                                      |
+| plt_ordi            | list[list[bool]]                       | Plateau contenant les bateaux de l’ordi                                                                                                     |
+| plt_joueur_view     | list[list[bool]]                       | Plateau contenant les tirs du joueurs et leurs résultats                                                                                    |
+| taille_nom_dict     | dict{int:str}                          | Dictionnaire qui met en relation la taille du bateau avec son nom                                                                            |
 | bateaux_dict_player | dict{int: dict{tuple(int, int): bool}} | Dictionnaire mettant en relation la taille du bateau avec un dictionnaire qui met en relation chaque coordonnées du bateau avec leur état. |
-| bateaux_dict_ordi | dict{int: dict{tuple(int, int): bool}} | Dictionnaire mettant en relation la taille du bateau avec un dictionnaire qui met en relation chaque coordonnées du bateau avec leur état. |
-| is_tour_joueur | bool | True si le joueur doit jouer pendant le cycle. Random à l’initialisation. |
+| bateaux_dict_ordi   | dict{int: dict{tuple(int, int): bool}} | Dictionnaire mettant en relation la taille du bateau avec un dictionnaire qui met en relation chaque coordonnées du bateau avec leur état. |
+| is_tour_joueur      | bool                                   | True si le joueur doit jouer pendant le cycle. Random à l’initialisation.                                                                  |
 
 ### Fonctions
 
-| Nom | Argument | Type | Rôle |
-| --- | --- | --- | --- |
-| construit_plt | taille: tuple(int, int), plts: list[list[list[bool]]], vue_plt: list[list[list[bool]]] | None | Construit les plateaux de jeu |
-| pose_bateaux | bateaux : dict{int: dict{tuple(int, int): bool}}, plt: list[list[bool]] | None | Positionne les bateaux sur le plateau en demandant à l’utilisateur de saisir les coordonnées |
-| est_touche | plt: list[list[bool]], bateaux_list: dict{int: dict{tuple(int, int): bool}}, cible: tuple(int, int) | bool | Retourne True si la cible touche une case non détruite d’un bateau |
-| affiche_plt | plt_view: list[list[bool]] | None | Affiche le plateau du joueur dans la console |
-| jouer | tour_joueur: bool, plt: list[list[bool]], plt_view: list[list[bool]], running: bool | None | Appelle la fonction play_ordi ou play_player en fonction de à qui est le tour |
-| jouer_joueur | plt: list[list[bool]], plt_view: list[list[bool]] | None | Fait jouer le joueur |
-| jouer_ordi | plt: list[list[bool]], plt_view: list[list[bool]] | None | Fait jouer l’ordi |
-| gagner | plt: list[list[bool]], plt_view: list[list[bool]], running: bool | bool | Arrête le jeu si le plateau (successivement celui du joueur et de l’ordi) ne contient plus de bateau et annonce le vainqueur. |
+| Nom           | Argument                                                                                            | Type | Rôle                                                                                                                           |
+| ------------- | --------------------------------------------------------------------------------------------------- | ---- | ------------------------------------------------------------------------------------------------------------------------------- |
+| construit_plt | taille: tuple(int, int), plts: list[list[list[bool]]], vue_plt: list[list[list[bool]]]              | None | Construit les plateaux de jeu                                                                                                   |
+| pose_bateaux  | bateaux : dict{int: dict{tuple(int, int): bool}}, plt: list[list[bool]]                             | None | Positionne les bateaux sur le plateau en demandant à l’utilisateur de saisir les coordonnées                                 |
+| est_touche    | plt: list[list[bool]], bateaux_list: dict{int: dict{tuple(int, int): bool}}, cible: tuple(int, int) | bool | Retourne True si la cible touche une case non détruite d’un bateau                                                            |
+| affiche_plt   | plt_view: list[list[bool]]                                                                          | None | Affiche le plateau du joueur dans la console                                                                                    |
+| jouer         | tour_joueur: bool, plt: list[list[bool]], plt_view: list[list[bool]], running: bool                 | None | Appelle la fonction play_ordi ou play_player en fonction de à qui est le tour                                                  |
+| jouer_joueur  | plt: list[list[bool]], plt_view: list[list[bool]]                                                   | None | Fait jouer le joueur                                                                                                            |
+| jouer_ordi    | plt: list[list[bool]], plt_view: list[list[bool]]                                                   | None | Fait jouer l’ordi                                                                                                              |
+| gagner        | plt: list[list[bool]], plt_view: list[list[bool]], running: bool                                    | bool | Arrête le jeu si le plateau (successivement celui du joueur et de l’ordi) ne contient plus de bateau et annonce le vainqueur. |
 
 # IV - Développement
 
