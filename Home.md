@@ -59,7 +59,7 @@ Apprendre à structurer un projet, se répartir les tâches, organiser le dével
 
 | Fonctions Principales                                                                                                                 | Fonctions Contraintes                                                                      | Fonction d’Estime                     |
 | ------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------ | -------------------------------------- |
-| FP1: Avoir deux plateaux <br> FP2: Positionner ses bateaux <br> FP3: Tirer sur les bateaux adverse <br> FP4: Gagner <br>  | FC1: Visionner les tires adverse et les siens <br> FC2: Visionner les plateaux <br>  | =(FE1: Avoir une interface graphique)= |
+| FP1: Avoir deux plateaux <br> FP2: Positionner ses bateaux <br> FP3: Tirer sur les bateaux adverse <br> FP4: Gagner <br>  | FC1: Visionner les tires adverse et les siens <br> FC2: Visionner les plateaux <br>  | (FE1: Avoir une interface graphique) |
 
 ### B) Les besoins non fonctionnels
 
